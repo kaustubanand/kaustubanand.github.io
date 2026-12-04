@@ -3905,3 +3905,50 @@
 		background-size: contain;
 		background-repeat: no-repeat;
 	}
+/* Accessibility (added 2026-12) */
+
+	/* Text and link colors that meet WCAG AA contrast on white and light gray */
+	body, input, select, textarea {
+		color: #666;
+	}
+
+	a {
+		color: #b5532f;
+	}
+
+	/* Dark tint over banner photos so white text stays readable on bright images */
+	#banner {
+		position: relative;
+	}
+
+		#banner::before {
+			content: "";
+			position: absolute;
+			top: 0; right: 0; bottom: 0; left: 0;
+			background: rgba(0, 0, 0, 0.4);
+			pointer-events: none;
+		}
+
+		#banner > * {
+			position: relative;
+			z-index: 1;
+		}
+
+		#banner, #banner h2, #banner p {
+			text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+		}
+
+		#banner a {
+			color: #fff;
+			border-bottom-color: rgba(255, 255, 255, 0.8);
+		}
+
+	/* Visible keyboard focus */
+	a:focus-visible, .button:focus-visible, input:focus-visible {
+		outline: 2px solid #b5532f;
+		outline-offset: 2px;
+	}
+
+		#banner a:focus-visible, #header a:focus-visible {
+			outline-color: #fff;
+		}
