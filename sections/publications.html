@@ -6,6 +6,13 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="../assets/css/main.css" />
+		<style>
+			ol.publications { list-style: none; padding: 0; margin: 0 0 2.5em 0; text-align: left; }
+			ol.publications li { margin: 0 0 1.5em 0; padding: 0; line-height: 1.5; }
+			ol.publications .pub-title { font-weight: 400; }
+			ol.publications .pub-authors, ol.publications .pub-venue { display: block; font-size: 0.9em; }
+			ol.publications strong { color: #444; }
+		</style>
 	</head>
 	<body class="landing is-preload">
 		<div id="page-wrapper">
@@ -45,44 +52,54 @@
 
          <!-- Banner -->
     <!-- Put a new image for the banner here -->
-				<section id="banner" 
-                style="background-image: url('../images/publications_banner.webp'); background-repeat:no-repeat;
-                background-size: cover;"> 
-					<h2>Publications (Page In Development)</h2>
-						<!-- <p>NASA ADS Page</p> -->
-					<h2><a href = "https://ui.adsabs.harvard.edu/search/filter_author_facet_hier_fq_author=OR&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAnand%2C%20K%2FAnand%2C%20Kaustub%20P%22&filter_author_facet_hier_fq_author=author_facet_hier%3A%221%2FAnand%2C%20K%2FAnand%2C%20Kaustub%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq=%7B!type%3Daqp%20v%3D%24fq_author%7D&fq_author=(author_facet_hier%3A%221%2FAnand%2C%20K%2FAnand%2C%20Kaustub%20P%22%20OR%20author_facet_hier%3A%221%2FAnand%2C%20K%2FAnand%2C%20Kaustub%22)&fq_database=(database%3Aastronomy%20OR%20database%3Aphysics)&p_=0&q=%20author%3A%22Anand%2C%20Kaustub%20P%22&sort=date%20desc%2C%20bibcode%20desc">NASA ADS Page</a></h2>
-				</section>   
-    
-    <!-- Main -->
-	<section id = "main" class="container">
-        <section class="box special">
-            <header class="major">
-                <h2>First Author Papers:</h2>
+				<section id="banner"
+				style="background-image: url('../images/publications_banner.webp'); background-repeat:no-repeat;
+				background-size: cover;">
+					<h2>Publications</h2>
+					<p>Full list on <a href="https://ui.adsabs.harvard.edu/search/q=author%3A%22Anand%2C%20Kaustub%22&sort=date%20desc%2C%20bibcode%20desc">NASA ADS</a> and <a href="https://orcid.org/0009-0007-2467-0139">ORCiD</a></p>
+				</section>
+
+	<!-- Main -->
+	<section id="main" class="container">
+		<section class="box special">
+			<header class="major">
+				<h2>First-Author Papers</h2>
 			</header>
-			<!-- <section class = "box special"> -->
-						<!-- <p> The Sesquinary Catastrophe on Deimos Can Reconcile Its Excited Past with Its Dynamically Cool Present -->
-	                        <!-- <br /> -->
-						<!-- </p> -->
-				<ul>
-				<li><a href = "https://iopscience.iop.org/article/10.3847/PSJ/ae2fba">The Sesquinary Catastrophe on Deimos Can Reconcile Its Excited Past with Its Dynamically Cool Present</a></li>
-				<!-- Ejected Surface Regolith as a Potential Source Material for Centaur Rings -->
-				<li><a href = "https://iopscience.iop.org/article/10.3847/PSJ/ae7724">Ejected Surface Regolith as a Potential Source Material for Centaur Rings</a></li>
-				</ul>
-	                    <!-- </p> -->
-			<header class="minor">
-                <h2>Collaborator Papers:</h2>
+			<ol class="publications">
+				<li>
+					<a class="pub-title" href="https://doi.org/10.3847/PSJ/ae7724">Ejected Surface Regolith as a Potential Source Material for Centaur Rings</a>
+					<span class="pub-authors"><strong>K. P. Anand</strong>, D. A. Minton, J. Brisset</span>
+					<span class="pub-venue"><em>The Planetary Science Journal</em>, 2026 · <a href="https://arxiv.org/abs/2605.29057">arXiv</a></span>
+				</li>
+				<li>
+					<a class="pub-title" href="https://doi.org/10.3847/PSJ/ae2fba">The Sesquinary Catastrophe on Deimos Can Reconcile Its Excited Past with Its Dynamically Cool Present</a>
+					<span class="pub-authors"><strong>K. P. Anand</strong>, M. Ćuk, D. A. Minton</span>
+					<span class="pub-venue"><em>The Planetary Science Journal</em>, 7, 2026 · <a href="https://arxiv.org/abs/2512.15976">arXiv</a></span>
+				</li>
+			</ol>
+
+			<header class="major">
+				<h2>Co-Authored Papers</h2>
 			</header>
-				<!-- <p>Two Possible Orbital Histories of Phobos</p>
-				<br /> -->
-				<ul>
-				<li><a href = "https://iopscience.iop.org/article/10.3847/PSJ/adc1ba">Two Possible Orbital Histories of Phobos</a></li>
-				<li><a href = "https://joss.theoj.org/papers/10.21105/joss.05409">Swiftest: An \textit{N}-body Integrator for Gravitational Systems</a></li>
-				<li><a href = "https://www.aanda.org/articles/aa/full_html/2025/06/aa52628-24/aa52628-24.html">Galaxy populations in protoclusters at cosmic noon</a></li>
-				</ul>
+			<ol class="publications">
+				<li>
+					<a class="pub-title" href="https://doi.org/10.1051/0004-6361/202452628">Galaxy Populations in Protoclusters at Cosmic Noon</a>
+					<span class="pub-authors">M. Andrews, M. C. Artale, A. Kumar, K.-S. Lee, T. Florek, <strong>K. Anand</strong>, et al.</span>
+					<span class="pub-venue"><em>Astronomy &amp; Astrophysics</em>, 698, A280, 2025</span>
+				</li>
+				<li>
+					<a class="pub-title" href="https://doi.org/10.3847/PSJ/adc1ba">Two Possible Orbital Histories of Phobos</a>
+					<span class="pub-authors">M. Ćuk, <strong>K. P. Anand</strong>, D. A. Minton</span>
+					<span class="pub-venue"><em>The Planetary Science Journal</em>, 2025 · <a href="https://arxiv.org/abs/2503.12691">arXiv</a></span>
+				</li>
+				<li>
+					<a class="pub-title" href="https://doi.org/10.21105/joss.05409">Swiftest: An <em>N</em>-body Integrator for Gravitational Systems</a>
+					<span class="pub-authors">C. Wishard, J. Pouplin, J. Elliott, D. Singh, <strong>K. Anand</strong>, D. Minton</span>
+					<span class="pub-venue"><em>Journal of Open Source Software</em>, 8(90), 5409, 2023</span>
+				</li>
+			</ol>
 		</section>
 	</section>
-				
-    <!-- <section id = "main" class="container"> -->
 	<section class="container">
 
         <section class="box special">
@@ -97,7 +114,6 @@
         </section>
     </section>
 
-    <!-- <h2>In Development.</h2> -->
 
 
 <!-- Footer -->
