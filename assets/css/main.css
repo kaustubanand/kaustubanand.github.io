@@ -3958,3 +3958,196 @@
 		#banner a:focus-visible, #header a:focus-visible {
 			outline-color: #fff;
 		}
+
+/* Style refresh (added 2026-12): keeps the Alpha look, tidies type, cards and contact links */
+
+	/* Darker, regular-weight body text */
+	body, input, select, textarea {
+		color: #4a4a4a;
+		font-weight: 400;
+	}
+
+	#main h2, .container h2, .box h3 {
+		color: #333;
+		font-weight: 400;
+	}
+
+	a:hover {
+		color: #8f3e22;
+	}
+
+	/* Cards: softer shadow, rounder corners, gentle lift on hover */
+	.box {
+		border-radius: 10px;
+		box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 8px 24px rgba(0, 0, 0, 0.06);
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+	}
+
+		.box:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06), 0 14px 32px rgba(0, 0, 0, 0.09);
+		}
+
+		/* Short accent line under card headings */
+		.box.special header.major::after {
+			content: "";
+			display: block;
+			width: 48px;
+			height: 3px;
+			margin: 0 auto 1.25em auto;
+			border-radius: 2px;
+			background: #e89980;
+		}
+
+		.box.special header.major h2 {
+			margin-bottom: 0.4em;
+		}
+
+		/* Left-aligned reading column inside centered cards */
+		.box.special p,
+		.box.special ul:not(.actions):not(.icons):not(.contact-pills) {
+			text-align: left;
+			max-width: 40em;
+			margin-left: auto;
+			margin-right: auto;
+		}
+
+		/* Accent dots in place of the default bullets */
+		.box ul:not(.actions):not(.icons):not(.contact-pills) {
+			list-style: none;
+			padding-left: 0;
+		}
+
+			.box ul:not(.actions):not(.icons):not(.contact-pills) > li {
+				position: relative;
+				padding-left: 1.4em;
+				margin: 0.35em 0;
+			}
+
+			.box ul:not(.actions):not(.icons):not(.contact-pills) > li::before {
+				content: "";
+				position: absolute;
+				left: 0;
+				top: 0.72em;
+				width: 7px;
+				height: 7px;
+				border-radius: 50%;
+				background: #e89980;
+			}
+
+	/* Less empty space between stacked cards */
+	#main {
+		padding-bottom: 2em;
+	}
+
+	@media screen and (min-width: 737px) {
+		.box {
+			padding: 2.25em 2.75em;
+		}
+
+		#main + .container, .container + .container {
+			margin-top: -1em;
+		}
+	}
+
+	/* Contact links as a row of pill buttons */
+	ul.contact-pills {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.75em;
+		list-style: none;
+		padding: 0;
+	}
+
+		ul.contact-pills li {
+			padding: 0;
+			margin: 0;
+		}
+
+		ul.contact-pills a {
+			display: inline-block;
+			padding: 0.35em 1.1em;
+			border: 1.5px solid #e89980;
+			border-radius: 999px;
+			color: #b5532f;
+			font-size: 0.9em;
+			transition: background-color 0.2s ease, color 0.2s ease;
+		}
+
+			ul.contact-pills a:hover {
+				background: #e89980;
+				color: #fff;
+			}
+
+	/* Footer icons a little stronger */
+	#footer .icons a {
+		color: #888;
+		opacity: 0.7;
+	}
+
+		#footer .icons a:hover {
+			color: #b5532f;
+			opacity: 1;
+		}
+
+	@media (prefers-reduced-motion: reduce) {
+		.box, .box:hover {
+			transition: none;
+			transform: none;
+		}
+	}
+
+	/* Dark mode, following the visitor's system setting */
+	@media (prefers-color-scheme: dark) {
+		body {
+			background: #14161c;
+		}
+
+		body, input, select, textarea {
+			color: #c9ccd3;
+		}
+
+		#main h2, .container h2, .box h3, body ol.publications strong {
+			color: #eceef2;
+		}
+
+		a, ul.contact-pills a {
+			color: #f0a58c;
+		}
+
+			a:hover {
+				color: #ffc4b0;
+			}
+
+		a:focus-visible, .button:focus-visible, input:focus-visible {
+			outline-color: #f0a58c;
+		}
+
+		.box {
+			background: #1e2129;
+			box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 8px 24px rgba(0, 0, 0, 0.4);
+		}
+
+			.box:hover {
+				box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 32px rgba(0, 0, 0, 0.5);
+			}
+
+		.dropotron {
+			background: #1e2129;
+			color: #c9ccd3;
+			box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+		}
+
+			.dropotron li a, .dropotron li span {
+				border-top-color: rgba(255, 255, 255, 0.06);
+			}
+
+		#footer {
+			background: #101217;
+		}
+
+			#footer .copyright, #footer .icons a {
+				color: #8a8f99;
+			}
+	}
