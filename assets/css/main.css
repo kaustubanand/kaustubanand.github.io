@@ -4217,3 +4217,56 @@
 		.button.primary:active {
 			background-color: #85391f;
 		}
+/* Entry lists (Research, Teaching, Contact pages): title, date, and a short note */
+
+	ol.entries {
+		list-style: none;
+		padding: 0;
+		margin: 0 auto 1em auto;
+		max-width: 40em;
+		text-align: left;
+	}
+
+		ol.entries li {
+			margin: 0 0 1.25em 0;
+			padding: 0;
+			line-height: 1.5;
+		}
+
+		ol.entries .entry-head {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: space-between;
+			align-items: baseline;
+			column-gap: 1em;
+		}
+
+		ol.entries .entry-title {
+			color: #333;
+			font-weight: 600;
+		}
+
+		ol.entries .entry-date {
+			color: #888;
+			font-size: 0.85em;
+			white-space: nowrap;
+		}
+
+		ol.entries .entry-meta {
+			display: block;
+			font-size: 0.9em;
+		}
+
+	.box.special p.address {
+		text-align: center;
+	}
+
+	@media (prefers-color-scheme: dark) {
+		ol.entries .entry-title {
+			color: #eceef2;
+		}
+
+		ol.entries .entry-date {
+			color: #8a8f99;
+		}
+	}
