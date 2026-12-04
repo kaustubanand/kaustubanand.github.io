@@ -3934,6 +3934,12 @@
 			z-index: 1;
 		}
 
+		/* Keep the content box that overlaps the banner on top of it */
+		#main {
+			position: relative;
+			z-index: 2;
+		}
+
 		#banner, #banner h2, #banner p {
 			text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 		}
