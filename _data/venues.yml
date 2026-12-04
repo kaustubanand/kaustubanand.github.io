@@ -1,0 +1,11 @@
+"PSJ":
+  url: https://iopscience.iop.org/journal/2632-3338
+  color: "#b5651d"
+
+"A&A":
+  url: https://www.aanda.org/
+  color: "#1f5f8b"
+
+"JOSS":
+  url: https://joss.theoj.org/
+  color: "#2e7d32"

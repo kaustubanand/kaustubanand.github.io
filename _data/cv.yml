@@ -1,0 +1,104 @@
+# MOCKUP: transcribed from Kaustub_CV.pdf (Dec 2026 version in the repo).
+cv:
+  name: Kaustub P. Anand
+  label: PhD Candidate, Planetary Dynamics
+  email: anand43@purdue.edu
+  location: West Lafayette, IN
+  image: ""
+  summary: PhD candidate at Purdue University (Physics & Astronomy, working in EAPS). Research in solar system dynamics, especially planetary rings, moons, comets, and small bodies such as Centaurs, mostly through numerical simulations.
+
+  social_networks:
+    - network: GitHub
+      username: kaustubanand
+    - network: ORCID
+      username: 0009-0007-2467-0139
+
+  sections:
+    Education:
+      - institution: Purdue University
+        location: West Lafayette, IN, USA
+        area: Physics
+        studyType: PhD
+        start_date: 2021-08
+        end_date: present
+        highlights:
+          - "Thesis: Understanding the origins and dynamics of rings and satellites with application to Centaurs and the Martian moons."
+          - "Advisor: Dr. David A. Minton"
+
+      - institution: Purdue University
+        location: West Lafayette, IN, USA
+        area: Physics Honors
+        studyType: BS
+        start_date: 2017-08
+        end_date: 2021-05
+        highlights:
+          - Minors in Astronomy and Math; graduated with Distinction.
+
+    Experience:
+      - company: Purdue University
+        position: Evolving a fluid Martian ring under the Yarkovsky–Schach effect
+        start_date: 2026-02
+        end_date: present
+        summary: "Advisors: Dr. David A. Minton and Dr. Matija Ćuk."
+
+      - company: Purdue University
+        position: Star formation in dust-obscured galaxy clusters (far-IR) and protoclusters in simulation
+        start_date: 2019-05
+        end_date: 2022-05
+        summary: "Advisors: Dr. Kyoung-Soo Lee and Dr. M. Celeste Artale."
+
+    Volunteer:
+      - company: AAS Division on Dynamical Astronomy
+        position: Local Organizing Committee, DDA 2027 (Bloomington, IN)
+        start_date: 2026-09
+        end_date: present
+
+      - company: Jet Propulsion Laboratory
+        position: Proposal Manager, Planetary Science Summer School
+        start_date: 2026-05
+        end_date: 2026-07
+        summary: Helped design Proserpina, a New Frontiers-class mission concept to Ceres.
+
+      - company: Purdue EAPS
+        position: Graduate Student Ombudsperson
+        start_date: 2026-05
+        end_date: present
+
+      - company: NASA Science Mission Directorate
+        position: Review Panel Executive Secretary (2 panels)
+        start_date: 2026
+        end_date: 2026
+
+      - company: Purdue EAPS
+        position: Organizer, Crater Café planetary science seminar
+        start_date: 2025-05
+        end_date: 2026-05
+
+    Selected Talks:
+      - bullet: "**Colloquium, Southwest Research Institute (SwRI)**, Nov 2026"
+      - bullet: "**AAS Division on Dynamical Astronomy (DDA)**, 2024–2026"
+      - bullet: "**AAS Division for Planetary Sciences (DPS)**, 2024, 2026"
+      - bullet: "**Gordon Research Seminar & Conference, Origins of the Solar System**, June 2025"
+      - bullet: "**NOIRLab: The Solar System in Context**, Sept–Oct 2025"
+      - bullet: "**Astronomy Seminar, University of Connecticut**, Feb 2025"
+      - bullet: "**Purdue EAPS Planetary Science Seminar (one talk per year)**, 2023–2026"
+
+    Awards:
+      - title: Purdue Graduate Student Government Travel Grant
+        date: 2025
+      - title: Purdue EAPS Departmental Travel Grant
+        date: 2025
+      - title: Hartmann Student Travel Grant for DPS
+        date: 2024
+      - title: Martin C. Jischke Outstanding International Student Award
+        date: 2021
+      - title: Arthur N. Pozner Memorial Scholarship
+        date: 2020
+
+    Skills:
+      - name: Programming
+        keywords: "Python, Fortran, C, C++, Java, IDL, MATLAB, LaTeX"
+      - name: Data & tools
+        keywords: "NetCDF, HDF5, SHTools, SAOImage DS9, IRAF"
+      - name: Physics coded
+        keywords: "Gravitational harmonics, collisional fragmentation, Yarkovsky and Yarkovsky–Schach forces, 1D fluid debris rings, hybrid fluid ring–N-body code"
