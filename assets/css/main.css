@@ -4140,7 +4140,7 @@
 			color: #c9ccd3;
 		}
 
-		#main h2, .container h2, .box h3, body ol.publications strong {
+		#main h2, .container h2, .box h3, body ol.publications strong, strong, b {
 			color: #eceef2;
 		}
 
